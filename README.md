@@ -99,7 +99,7 @@ Each generated agent has its own worldview — healthcare, education, fintech, e
 Clone the repo:
 
 ```bash
-git clone https://github.com/your-repo-here.git
+git clone https://github.com/Anand-Velpuri/Agent-Creator.git
 cd AgentCreator
 ```
 
